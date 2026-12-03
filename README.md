@@ -1,5 +1,9 @@
 # Juan Acosta — Portfolio de desarrollo web
 
+<img width="1485" height="882" alt="Captura de pantalla 2026-12-03 193715" src="https://github.com/user-attachments/assets/a6d46eda-2b84-47e1-8010-fa10f9c89d5f" />
+
+Deploy: https://juan-acosta-portfolio.vercel.app/
+
 Mi portfolio personal como desarrollador Full Stack. Reúne proyectos, experiencia y tecnologías con las que trabajo, junto con una selección de mi fotografía.
 
 Lo desarrollé para presentar mi trabajo a potenciales empleadores y clientes, poniendo el foco en cómo abordo necesidades reales y las transformo en aplicaciones web.
