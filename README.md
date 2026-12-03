@@ -1,47 +1,113 @@
-# Portfolio de Juan Acosta
+# Juan Acosta — Portfolio de desarrollo web
 
-Portfolio personal de una sola página, desarrollado con React, Vite, JavaScript y SCSS. El retrato original se sirve desde el proyecto. La página funciona en un alojamiento estático.
+Mi portfolio personal como desarrollador Full Stack. Reúne proyectos, experiencia y tecnologías con las que trabajo, junto con una selección de mi fotografía.
 
-## Ejecutar localmente
+Lo desarrollé para presentar mi trabajo a potenciales empleadores y clientes, poniendo el foco en cómo abordo necesidades reales y las transformo en aplicaciones web.
 
-Usá Node.js 22.12 o posterior y npm. Desde esta carpeta ejecutá:
+## Vista general
+
+Sitio de una sola página con diseño responsive, una estética azul noche y un retrato personalizado en pixel art.
+
+Incluye:
+
+- Presentación y enlaces profesionales.
+- Proyectos destacados con detalles expandibles.
+- Información sobre mi experiencia y tecnologías.
+- Galería de fotografías propias.
+- Contacto por correo.
+
+La interfaz incorpora navegación fija, una animación de escritura en la presentación y transiciones de entrada al recorrer las secciones. Las animaciones respetan la preferencia de movimiento reducido del usuario.
+
+## Tecnologías
+
+- React
+- JavaScript
+- Vite
+- SCSS
+
+El portfolio funciona como un sitio estático y no requiere backend ni base de datos.
+
+## Proyectos presentados
+
+### CoopeWeb
+
+Aplicación para organizar tareas técnicas y dar seguimiento a reclamos en una cooperativa.
+
+Estuve a cargo de la identificación del problema, el diseño y desarrollo de la solución, la presentación al consejo de administración, la implementación y la capacitación de los empleados involucrados. También continúo realizando correcciones y mejoras.
+
+Es una aplicación de uso interno con código privado. El portfolio incluye una captura anonimizada y una descripción del trabajo realizado.
+
+### Juan Acosta Photography
+
+Portfolio y tienda de fotografía que diseñé y desarrollé para mostrar mi trabajo y gestionar pedidos de fotos de eventos deportivos mediante WhatsApp.
+
+**Tecnologías:** React, Vite, SCSS y Cloudinary.
+
+[Sitio web](https://www.juanacostaph.com.ar/) · [Repositorio](https://github.com/Juaanx7/juan-acosta-photography)
+
+### VelocNet
+
+Landing page de demostración para una empresa ficticia de servicios de Internet.
+
+**Tecnologías:** React, Vite, SCSS y Framer Motion.
+
+[Demo](https://landingisp.onrender.com) · [Repositorio](https://github.com/Juaanx7/LandingISP)
+
+### NetworkPulse
+
+Dashboard de demostración para consultar información de una red mediante gráficos, tablas y filtros con datos simulados.
+
+**Tecnologías:** React, Vite, SCSS, React Router y Recharts.
+
+[Demo](https://networkpulse-dashboard.onrender.com) · [Repositorio](https://github.com/Juaanx7/networkpulse-dashboard)
+
+## Ejecución local
+
+Requisitos: Node.js 22.12 o posterior y npm.
+
+Instalar las dependencias:
 
 ```sh
 npm install
+```
+
+Iniciar el servidor de desarrollo:
+
+```sh
 npm run dev
 ```
 
-Abrí la dirección local que imprime Vite. Para compilar y revisar la versión de producción:
+Abrir la dirección que indica Vite en la terminal.
+
+## Compilación
+
+Generar la versión de producción:
 
 ```sh
 npm run build
+```
+
+Revisarla localmente:
+
+```sh
 npm run preview
 ```
 
-Publicá **el contenido de `dist/`** en tu alojamiento estático. Vite usa una base relativa para que el sitio también funcione en un subdirectorio.
+Los archivos de producción se generan en `dist/` y pueden publicarse en un alojamiento estático.
 
-## Editar contenido
+## Personalización del contenido
 
-En `src/data/portfolio.js` están los textos, títulos de sección, tecnologías, proyectos, fotos y enlaces. Cada proyecto destacado tiene un arreglo de subtítulos y párrafos para su detalle expandible.
+- `src/data/portfolio.js`: textos, proyectos, tecnologías, fotografías y enlaces.
+- `src/styles/site.scss`: estilos generales, colores, espaciado y diseño responsive.
+- `public/images/`: retrato, capturas de proyectos y fotografías.
 
-En `src/styles/site.scss` están la paleta, el ancho máximo de lectura, la separación entre secciones y los ajustes para distintos tamaños de pantalla.
+Las imágenes de proyectos incluyen texto alternativo y dimensiones para reservar su espacio durante la carga. Las fotografías permiten ajustar el encuadre mediante la propiedad `objectPosition`.
 
-## Capturas incorporadas
+## Autor
 
-- CoopeWeb usa el tablero semanal anonimizado de `public/images/coopeweb.png` (1485 × 1059).
-- Juan Acosta Photography usa la captura de Pampa de Achala en `public/images/juan-acosta-photography.webp` (2527 × 1260), convertida a WebP sin pérdida.
+**Juan Acosta**  
+Desarrollador Full Stack · San Marcos Sierras, Córdoba, Argentina.
 
-Para reemplazar una captura, actualizá `image` con la ruta relativa a `public/`, `alt` con su descripción e `imageWidth` e `imageHeight` con sus dimensiones en píxeles. El navegador usa esas dimensiones para reservar el espacio antes de cargar la imagen.
+[GitHub](https://github.com/Juaanx7) · [LinkedIn](https://www.linkedin.com/in/juan-acosta-qui%C3%B1ones/) · [Fotografía](https://www.juanacostaph.com.ar/)
 
-## Fotografías incorporadas
-
-La galería incluye Paisaje (Cerro El Mástil, DSC09210), Deportes (enduro en Las Pircas, DSC04625) y Conciertos (Festival de la Miel, DSC06530). Las copias WebP de 1440 px de ancho en `public/images/` conservan el encuadre completo. En el arreglo `photos`, `objectPosition` permite desplazar cada foto dentro de su marco 4:3 sin volver a exportarla.
-
-## Proyectos y accesos
-
-- **CoopeWeb** es una aplicación de uso interno con repositorio privado. El portfolio muestra la captura anonimizada y el detalle del proyecto. Los campos `demo` y `code` quedan en `null`.
-- **Juan Acosta Photography** ofrece enlaces al sitio y al repositorio. Usa React, Vite, SCSS y Cloudinary.
-- **VelocNet** es un proyecto de demostración con demo y código. Usa React, Vite, SCSS y Framer Motion.
-- **NetworkPulse** es un proyecto de demostración con demo, código y datos simulados. Usa React, Vite, SCSS, React Router y Recharts.
-
-El retrato está en `public/images/juan-acosta.png`. Las ilustraciones esquemáticas de proyectos y los espacios de fotografía se reemplazan automáticamente al configurar las imágenes.
+**Contacto:** [juaanx7@gmail.com](mailto:juaanx7@gmail.com)
